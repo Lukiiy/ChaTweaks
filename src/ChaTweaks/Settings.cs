@@ -16,7 +16,7 @@ public static class IngameSettings
     [HarmonyPostfix]
     private static void Inject(SettingsMenu __instance) // injects the client toggles into the settings menu
     {
-        DropdownOption template = __instance.muteChat;
+        DropdownOption template = __instance.muteTextChat;
         if (template == null) return;
 
         foreach (var setting in Toggleables) AddToggleThing(template, template.transform.parent, __instance.generalTooltip, setting);
