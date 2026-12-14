@@ -10,3 +10,7 @@
 - Renamed "Persistent Text Chat" to "Persistent Chat" (big change ik)
 - Minor changes
 - Tweaked Recall message saving
+
+### 1.1.1
+
+- Added support for Super Battle Golf 1.5.0-850
